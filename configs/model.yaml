@@ -1,0 +1,9 @@
+---
+seq_len: 128
+input_dim: 5
+hidden_dim: 24
+latent_dim: 24
+num_layers: 3
+
+evaluation_models_num_layers: 1
+evaluation_hidden_dim: 3

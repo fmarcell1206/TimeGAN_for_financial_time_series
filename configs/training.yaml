@@ -1,0 +1,10 @@
+--- 
+batch_size: 32
+learning_rate: 0.0005
+gamma: 1
+epoch: 100
+
+discriminative_evaluation_epoch: 50
+predictive_evaluation_epoch: 100
+evaluation_batch_size: 32
+evaluation_iterations: 100

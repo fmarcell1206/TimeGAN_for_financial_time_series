@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+outputs/
+generated_data/
+saved_models/
+
+*.npy
+*.pth
+*.pt
+
+.idea/
+.vscode/
+
+.env
