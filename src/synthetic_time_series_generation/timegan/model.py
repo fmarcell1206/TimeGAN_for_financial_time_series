@@ -193,17 +193,3 @@ class TimeGAN(nn.Module):
                 samples[i] = x_hat
 
             return samples
-
-        '''
-        #z = torch.rand(n_sample, self.len_log_diff_data, self.input_dim, device = self.device)          #uniform distribution
-        #z = torch.randn(n_sample, self.len_log_diff_data, self.input_dim, device = self.device)       #normal distribution
-
-        student_t = StudentT(df = 5.0)            #student t distribution
-        z = student_t.sample((n_sample, self.len_log_diff_data, self.input_dim)).to(self.device)      #student t distribution
-
-        e_hat = self.generator(z)
-        h_hat = self.supervisor(e_hat)
-        x_hat = self.recovery(h_hat)
-        
-        return x_hat.cpu().numpy()
-        '''
