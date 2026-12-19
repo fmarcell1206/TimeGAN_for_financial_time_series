@@ -51,10 +51,12 @@ pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytor
 python -m scripts.main
 ```
 
+---
+
 ### Train the original TimeGAN
 
 ```bash
-python -m scripts.original_timegan --distribution normal --seq_len 24
+python -m scripts.original_timegan --distribution normal --seq_len 128
 ```
 
 Available distributions:
@@ -67,12 +69,6 @@ Available sequence lengths:
 
 - `24`
 - `128`
-
-Example:
-
-```bash
-python -m scripts.original_timegan --distribution student_t --seq_len 128
-```
 
 ---
 
