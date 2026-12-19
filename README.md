@@ -38,6 +38,7 @@ Install the required packages
 
 ```bash
 pip install -r requirements.txt
+pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
 ```
 
 ---
