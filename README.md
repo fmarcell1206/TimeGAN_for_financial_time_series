@@ -45,7 +45,7 @@ pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytor
 
 ## Running the project
 
-### Run the best configurations of each model
+### Run the best configuration of each model
 
 ```bash
 python -m scripts.main
@@ -75,7 +75,7 @@ Available sequence lengths:
 ### Train the modified TimeGAN+
 
 ```bash
-python -m scripts.timegan_plus --distribution normal
+python -m scripts.timegan_plus --distribution student_t
 ```
 
 Available distributions:
