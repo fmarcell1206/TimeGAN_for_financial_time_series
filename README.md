@@ -103,25 +103,14 @@ Available distributions:
 
 Generated datasets, trained models, evaluation results and visualizations are automatically saved into their corresponding directories:
 
-- `generated_data/`
-- `saved_models/`
-- `evaluation/`
+- `data/`
+    - `generated/`
+    - `processed/`
+    - `raw/`
+  
 - `outputs/`
+    - `evaluation/`
+    - `models/`
+    - `visualizations/`
 
 ---
-
-## Reproducibility
-
-All experiments use a fixed random seed to ensure reproducible results whenever deterministic algorithms are available.
-
----
-
-## Requirements
-
-Python 3.10+ is recommended.
-
-Install all dependencies using
-
-```bash
-pip install -r requirements.txt
-```
