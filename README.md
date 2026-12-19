@@ -103,6 +103,7 @@ Available distributions:
 
 Generated datasets, trained models, evaluation results and visualizations are automatically saved into their corresponding directories:
 
+```text
 data/
 ├── generated/
 ├── processed/
@@ -112,5 +113,6 @@ outputs/
 ├── evaluation/
 ├── models/
 └── visualizations/
+```
 
 ---
