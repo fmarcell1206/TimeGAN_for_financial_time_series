@@ -30,7 +30,7 @@ cd <repository_name>
 ### Create a Conda environment (optional but recommended)
 
 ```bash
-conda create -n timegan python=3.12
+conda create -n timegan python=3.10
 conda activate timegan
 ```
 
