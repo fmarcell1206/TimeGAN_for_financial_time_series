@@ -43,7 +43,6 @@ def backtest():
         all_trade_statistics.append(trade_stats)
 
         if i == 1:
-            #plot_equities(equity)
             plot_trades_and_indicators(sample, actions, short_term_sma_values, long_term_sma_values)
 
             output_dir = BACKTESTING

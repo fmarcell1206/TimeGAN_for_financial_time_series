@@ -23,7 +23,7 @@ def calculate_trade_statistics(trades: np.ndarray, trade_returns: np.ndarray, le
             "average_holding_period": 0.0,
             "min_holding_time": 0,
             "max_holding_time": 0,
-            "exposure": 0.0,
+            "exposure": 0.0
         }
 
     winners = trades[trades > 0]

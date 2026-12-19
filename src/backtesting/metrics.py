@@ -51,7 +51,7 @@ def calculate_metrics(portfolio: np.ndarray, sample: np.ndarray, risk_free_rate:
         "Sortino Ratio": float(sortino)
     }
 
-def plot_equities(equities: np.ndarray, single: bool = False):
+def plot_equities(equities: np.ndarray):
     plt.figure(figsize=(12, 6)) 
 
     for i in range(equities.shape[0]):
@@ -70,10 +70,7 @@ def plot_equities(equities: np.ndarray, single: bool = False):
     output_dir = BACKTESTING
     output_dir.mkdir(parents = True, exist_ok = True)
 
-    if single:
-        plt.savefig(output_dir / "single_equity.pdf")
-    else:
-        plt.savefig(output_dir / "equities.pdf")
+    plt.savefig(output_dir / "equities.pdf")
     
     plt.close()
 
@@ -98,20 +95,9 @@ def plot_trades_and_indicators(price, actions, short_term_sma_values, long_term_
             plt.text(i, price[i] + 0.5, down_traingular, fontsize = 16, ha = 'center', color = 'green')
         elif actions[i] == 2:
             plt.text(i, price[i] - 0.5, up_triangular, fontsize = 16, ha = 'center', color = 'red')
-    
-    '''
-    plt.xlabel('Napok', fontsize = 22, labelpad = 10, fontstyle = 'italic')
-    plt.ylabel('Korrigált záróár', fontsize = 22, labelpad = 10, fontstyle = 'italic')
-    plt.tick_params(axis = 'both', labelsize = 20)
-    #plt.title('TimeGAN, egyenletes, extrapolálás, 24 hosszú ablakok', fontsize = 22, fontstyle = 'italic', fontweight = 'bold', pad = 20)
-    plt.grid(True)
-    plt.legend(fontsize = 12)
-    plt.tight_layout()
-    '''
 
     plt.xlabel('Napok', fontsize = 22, labelpad = 10, fontstyle = 'italic')
     plt.ylabel('Korrigált záróár', fontsize = 22, labelpad = 10, fontstyle = 'italic')
-    #plt.title('Kereskedések')
     plt.tick_params(axis = 'both', labelsize = 20)
     plt.grid(True)
     plt.legend(fontsize = 16)
@@ -123,9 +109,3 @@ def plot_trades_and_indicators(price, actions, short_term_sma_values, long_term_
     plt.savefig(output_dir / "trades_and_signals.pdf")
     
     plt.close()
-
-def main():
-    calculate_metrics()
-
-if __name__ == '__main__':
-    main()
